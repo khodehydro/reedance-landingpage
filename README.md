@@ -17,6 +17,8 @@ npm run preview
 
 ## منبع طراحی و محتوا
 
+- رابط لندینگ با زمینهٔ روشن و رنگ تأکیدی آبی طراحی شده است؛ پالت از طریق متغیرهای CSS در `src/style.css` تنظیم می‌شود.
+
 - [60fps.design](https://60fps.design/) مرجع طراحی اولیهٔ صفحه است؛ هیچ تصویر یا کد آن سایت بازنشر نشده است.
 - ادعاهای محصول و دارایی‌های برند از [شاخهٔ اندروید](https://github.com/khodehydro/reedance-android/tree/ba9b57a3e60746d1dc41b30e10ae1643dd88e0be) بررسی شده‌اند. لوگو، تصویر استارتر و پرچم‌های انگلیس، اسپانیا، ترکیه و کرهٔ جنوبی از `android/app/src/main/res/drawable-nodpi` گرفته شده‌اند. مجوز آیکن‌های Lucide همراه فایل‌هاست.
 - فونت لندینگ **Estedad** است (همان فونت [چکیدا](https://chekida.com/))؛ وزن‌های Regular، Bold و Black از مخزن رسمی [aminabedi68/Estedad](https://github.com/aminabedi68/Estedad) با مجوز OFL-1.1 گرفته شده‌اند و متن مجوز در `public/fonts/Estedad-OFL.txt` است.
