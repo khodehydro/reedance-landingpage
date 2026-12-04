@@ -1,32 +1,33 @@
 @font-face{font-family:Estedad;src:url('/fonts/estedad.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap}
 @font-face{font-family:Estedad;src:url('/fonts/estedad_bold.woff2') format('woff2');font-style:normal;font-weight:700;font-display:swap}
 @font-face{font-family:Estedad;src:url('/fonts/estedad_black.woff2') format('woff2');font-style:normal;font-weight:900;font-display:swap}
-/* Reedance Android Theme.kt · CharcoalDarkColors */
+/* Light, blue-forward palette for the landing page. */
 :root{
   font-family:Estedad,Tahoma,sans-serif;
-  color-scheme:dark;
+  color-scheme:light;
   color:var(--ink);
   background:var(--background);
-  --background:#121212;
-  --ink:#f5f5f5;
-  --muted:#b3b3b3;
-  --accent:#9bc4ff;
-  --on-accent:#121212;
-  --surface:#1c1c1c;
-  --surface-ink:#f2f2f2;
-  --surface-low:#181818;
-  --surface-high:#282828;
-  --surface-bright:#363636;
-  --primary-container:#303030;
-  --secondary:#cbcbcb;
-  --secondary-container:#2a2a2a;
-  --line:#393939;
-  --outline:#737373;
+  --background:#f7faff;
+  --ink:#162b46;
+  --muted:#50647b;
+  --accent:#1555b5;
+  --on-accent:#ffffff;
+  --surface:#ffffff;
+  --surface-ink:#162b46;
+  --surface-low:#f2f7fd;
+  --surface-high:#eaf3ff;
+  --surface-bright:#e5f0ff;
+  --primary-container:#e3efff;
+  --secondary:#435b77;
+  --secondary-container:#edf4fd;
+  --line:#d6e3f1;
+  --outline:#8ca6c3;
+  --shadow:rgba(39,83,137,.12);
   --wrap:1170px;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0}
+body{margin:0;background:radial-gradient(ellipse 70% 400px at 50% 0%,#e7f2ff 0%,transparent 100%),var(--background)}
 button,input{font:inherit}
 button{cursor:pointer}
 a{color:inherit;text-decoration:none}
@@ -73,7 +74,7 @@ h1,h2,h3,p{margin:0}
 }
 .feature-cell{
   grid-column:span 2;display:grid;place-items:center;position:relative;isolation:isolate;
-  aspect-ratio:25/28;color:#eaf3ff;text-align:center;scroll-margin-top:24px;
+  aspect-ratio:25/28;color:var(--ink);text-align:center;scroll-margin-top:24px;
 }
 .feature-cell:nth-child(1){grid-area:1/2/auto/span 2}
 .feature-cell:nth-child(2){grid-area:1/4/auto/span 2}
@@ -82,7 +83,7 @@ h1,h2,h3,p{margin:0}
 .feature-cell:nth-child(5){grid-area:2/5/auto/span 2}
 .feature-cell:nth-child(6){grid-area:3/2/auto/span 2}
 .feature-cell:nth-child(7){grid-area:3/4/auto/span 2}
-.cell-shape{position:absolute;inset:0;width:100%;height:100%;z-index:-1;fill:none;stroke:#fff;stroke-width:2}
+.cell-shape{position:absolute;inset:0;width:100%;height:100%;z-index:-1;fill:var(--surface-high);stroke:#a9c9eb;stroke-width:1}
 .cell-content{display:grid;justify-items:center;gap:5px;width:80%;max-width:196px}
 .cell-icon{width:clamp(21px,3vw,34px);height:clamp(21px,3vw,34px);margin-bottom:3px}
 .cell-content h3{font-size:clamp(14px,2.6vw,22px);font-weight:900;line-height:1.35;text-wrap:balance}
@@ -90,7 +91,7 @@ h1,h2,h3,p{margin:0}
 .feature-cell:target .cell-shape{stroke-width:3}
 .starter{display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:20px;background:var(--surface);border:1px solid var(--line);border-radius:25px;padding:26px clamp(22px,6vw,77px);overflow:hidden}
 .starter p{max-width:none;margin-top:8px}
-.starter-art{justify-self:center;width:220px;height:auto;filter:drop-shadow(0 12px 25px #0008)}
+.starter-art{justify-self:center;width:220px;height:auto;filter:drop-shadow(0 12px 25px var(--shadow))}
 .languages{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:18px 0 0;list-style:none}
 .languages li{display:inline-flex;align-items:center;gap:7px;padding:6px 8px 6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface-high);color:var(--surface-ink);font-size:13px;font-weight:700;line-height:1.35;white-space:nowrap}
 .languages img{flex:none}
@@ -122,7 +123,7 @@ h1,h2,h3,p{margin:0}
 .reetalk-points p{font-size:13.5px;color:var(--muted);line-height:1.8}
 .reetalk-topics{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:22px 0 0;list-style:none}
 .reetalk-topics li{padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface-high);color:var(--surface-ink);font-size:12.5px;font-weight:700;line-height:1.35;white-space:nowrap}
-.chat-card{background:linear-gradient(160deg,var(--surface-high),var(--surface));border:1px solid var(--line);border-radius:25px;padding:18px;box-shadow:0 24px 60px #0006}
+.chat-card{background:linear-gradient(160deg,var(--surface-high),var(--surface));border:1px solid var(--line);border-radius:25px;padding:18px;box-shadow:0 24px 60px var(--shadow)}
 .chat-head{display:flex;align-items:center;gap:10px;padding-bottom:14px;border-bottom:1px solid var(--line)}
 .chat-avatar{width:40px;height:40px;flex:none;border-radius:50%;display:grid;place-items:center;background:var(--primary-container);color:var(--accent)}
 .chat-avatar .icon{width:20px;height:20px}
@@ -137,7 +138,7 @@ h1,h2,h3,p{margin:0}
 .chat-bubble--user{background:var(--accent);color:var(--on-accent);border-start-start-radius:16px;border-start-end-radius:4px}
 .chat-line{font-size:14px;line-height:1.55}
 .chat-trans{font-size:12.5px;color:var(--muted);line-height:1.7;margin-top:2px}
-.chat-bubble--user .chat-trans{color:color-mix(in srgb,var(--on-accent) 68%,transparent)}
+.chat-bubble--user .chat-trans{color:color-mix(in srgb,var(--on-accent) 92%,transparent)}
 .chat-play{position:absolute;inset-inline-end:8px;bottom:8px;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,currentColor 14%,transparent)}
 .chat-play .icon{width:12px;height:12px}
 .chat-bubble--roleplay{background:transparent;border:1.5px dashed var(--outline);color:var(--muted);padding:10px 12px;display:flex;align-items:center;gap:8px}
@@ -154,7 +155,7 @@ h1,h2,h3,p{margin:0}
 @media(max-width:800px){
   .wrap{width:calc(100% - 36px)}
   .site-header{min-height:66px;grid-template-columns:1fr auto auto;gap:9px}
-  .site-header nav{display:none;position:absolute;top:calc(100% + 7px);inset-inline:0;z-index:3;background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:10px;gap:2px;box-shadow:0 10px 25px #0008}
+  .site-header nav{display:none;position:absolute;top:calc(100% + 7px);inset-inline:0;z-index:3;background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:10px;gap:2px;box-shadow:0 10px 25px var(--shadow)}
   .site-header nav[data-open=true]{display:grid}
   .site-header nav a{padding:9px}
   .menu-toggle{order:3;display:grid;place-items:center;width:40px;height:40px;border-radius:10px;border:1px solid var(--outline);background:var(--surface-high);color:var(--ink);font-size:19px}
