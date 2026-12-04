@@ -1,24 +1,24 @@
 @font-face{font-family:Estedad;src:url('/fonts/estedad.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap}
 @font-face{font-family:Estedad;src:url('/fonts/estedad_bold.woff2') format('woff2');font-style:normal;font-weight:700;font-display:swap}
 @font-face{font-family:Estedad;src:url('/fonts/estedad_black.woff2') format('woff2');font-style:normal;font-weight:900;font-display:swap}
-/* Light, blue-forward palette for the landing page. */
+/* Neutral text and the Android splash screen’s brand blue. */
 :root{
   font-family:Estedad,Tahoma,sans-serif;
   color-scheme:light;
   color:var(--ink);
   background:var(--background);
   --background:#f7faff;
-  --ink:#162b46;
-  --muted:#50647b;
-  --accent:#1555b5;
+  --ink:#1c1c1c;
+  --muted:#555555;
+  --accent:#002afc;
   --on-accent:#ffffff;
   --surface:#ffffff;
-  --surface-ink:#162b46;
+  --surface-ink:#1c1c1c;
   --surface-low:#f2f7fd;
   --surface-high:#eaf3ff;
   --surface-bright:#e5f0ff;
   --primary-container:#e3efff;
-  --secondary:#435b77;
+  --secondary:#505050;
   --secondary-container:#edf4fd;
   --line:#d6e3f1;
   --outline:#8ca6c3;
@@ -87,7 +87,7 @@ h1,h2,h3,p{margin:0}
 .cell-content{display:grid;justify-items:center;gap:5px;width:80%;max-width:196px}
 .cell-icon{width:clamp(21px,3vw,34px);height:clamp(21px,3vw,34px);margin-bottom:3px}
 .cell-content h3{font-size:clamp(14px,2.6vw,22px);font-weight:900;line-height:1.35;text-wrap:balance}
-.cell-content p{font-size:clamp(12px,1.9vw,15px);line-height:1.55;text-wrap:pretty}
+.cell-content p{color:var(--muted);font-size:clamp(12px,1.9vw,15px);line-height:1.55;text-wrap:pretty}
 .feature-cell:target .cell-shape{stroke-width:3}
 .starter{display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:20px;background:var(--surface);border:1px solid var(--line);border-radius:25px;padding:26px clamp(22px,6vw,77px);overflow:hidden}
 .starter p{max-width:none;margin-top:8px}
