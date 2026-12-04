@@ -58,7 +58,7 @@ h1,h2,h3,p{margin:0}
 .eyebrow{border:1px solid var(--line);background:var(--surface-high);border-radius:30px;padding:5px 12px}
 .status-dot{width:7px;height:7px;border-radius:50%;display:inline-block;background:var(--accent);flex:none}
 .hero h1{font-size:clamp(42px,6.25vw,91px);line-height:1.22;letter-spacing:-.062em;font-weight:900;margin:13px 0 10px;text-wrap:balance}
-.hero h1 em,.period{color:var(--accent);font-style:normal}
+.hero h1 em{color:var(--accent);font-style:normal}
 .hero-intro p{font-size:17px;color:var(--muted);line-height:1.85}
 .hero-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:23px}
 .section{margin-top:90px;scroll-margin-top:24px}
@@ -130,7 +130,6 @@ h1,h2,h3,p{margin:0}
 .chat-head-text{display:grid;gap:1px}
 .chat-head-text strong{font-size:15px}
 .chat-head-text span{font-size:12px;color:var(--muted)}
-.chat-level{margin-inline-start:auto;background:var(--accent);color:var(--on-accent);font-weight:900;font-size:12px;border-radius:8px;padding:3px 8px}
 .chat-body{display:grid;gap:10px;padding:16px 2px}
 .chat-row{display:flex}
 .chat-row--user{justify-content:flex-end}
