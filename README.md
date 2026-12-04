@@ -18,7 +18,8 @@ npm run preview
 ## منبع طراحی و محتوا
 
 - [60fps.design](https://60fps.design/) مرجع طراحی اولیهٔ صفحه است؛ هیچ تصویر یا کد آن سایت بازنشر نشده است.
-- ادعاهای محصول و دارایی‌های برند از [شاخهٔ اندروید](https://github.com/khodehydro/reedance-android/tree/ba9b57a3e60746d1dc41b30e10ae1643dd88e0be) بررسی شده‌اند. لوگو، تصویر استارتر و پرچم‌های انگلیس، اسپانیا، ترکیه و کرهٔ جنوبی از `android/app/src/main/res/drawable-nodpi` و فونت‌ها از `android/app/src/main/res/font` گرفته شده‌اند. مجوز فونت‌ها و آیکن‌های Lucide همراه فایل‌هاست.
+- ادعاهای محصول و دارایی‌های برند از [شاخهٔ اندروید](https://github.com/khodehydro/reedance-android/tree/ba9b57a3e60746d1dc41b30e10ae1643dd88e0be) بررسی شده‌اند. لوگو، تصویر استارتر و پرچم‌های انگلیس، اسپانیا، ترکیه و کرهٔ جنوبی از `android/app/src/main/res/drawable-nodpi` گرفته شده‌اند. مجوز آیکن‌های Lucide همراه فایل‌هاست.
+- فونت لندینگ **Estedad** است (همان فونت [چکیدا](https://chekida.com/))؛ وزن‌های Regular، Bold و Black از مخزن رسمی [aminabedi68/Estedad](https://github.com/aminabedi68/Estedad) با مجوز OFL-1.1 گرفته شده‌اند و متن مجوز در `public/fonts/Estedad-OFL.txt` است.
 - چیدمان شش‌ضلعی امکانات از صفحهٔ بازی واژه‌سازی اندروید الهام گرفته و عنوان و توضیح هر قابلیت را داخل همان خانه نمایش می‌دهد.
 - کارت ری‌تاک بر اساس بخش تمرین مکالمه (گفت‌وگوها) اپ اندروید طراحی شده؛ گفت‌وگوهای دسته‌بندی‌شده، متن و ترجمه، واژه‌های هر گفت‌وگو و تمرین با نقش‌آفرینی از همان اپ گرفته شده‌اند.
 - دکمه‌های دانلود به [صفحهٔ ری‌دنس در بازار](https://cafebazaar.ir/app/com.hydro.reedance) با شناسهٔ بستهٔ `com.hydro.reedance` هدایت می‌شوند.

@@ -1,9 +1,9 @@
-@font-face{font-family:Vazirmatn;src:url('/fonts/vazirmatn.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap}
-@font-face{font-family:Vazirmatn;src:url('/fonts/vazirmatn_bold.woff2') format('woff2');font-style:normal;font-weight:700;font-display:swap}
-@font-face{font-family:Vazirmatn;src:url('/fonts/vazirmatn_black.woff2') format('woff2');font-style:normal;font-weight:900;font-display:swap}
+@font-face{font-family:Estedad;src:url('/fonts/estedad.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:Estedad;src:url('/fonts/estedad_bold.woff2') format('woff2');font-style:normal;font-weight:700;font-display:swap}
+@font-face{font-family:Estedad;src:url('/fonts/estedad_black.woff2') format('woff2');font-style:normal;font-weight:900;font-display:swap}
 /* Reedance Android Theme.kt · CharcoalDarkColors */
 :root{
-  font-family:Vazirmatn,Tahoma,sans-serif;
+  font-family:Estedad,Tahoma,sans-serif;
   color-scheme:dark;
   color:var(--ink);
   background:var(--background);
